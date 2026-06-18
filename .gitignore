@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+.env
+backend/public/
+.DS_Store
+coverage/
+.pytest_cache/
+__pycache__/
